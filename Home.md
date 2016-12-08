@@ -1,1 +1,1 @@
-Welcome to the chu wiki!
+Welcome to the chu wikiio!
